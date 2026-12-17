@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monkey D. Luffy — Future King of the Pirates. A premium fan portfolio celebrating the captain of the Straw Hat Pirates.">
+  <title>Monkey D. Luffy | Future King of the Pirates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@500;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Ambient background layers -->
+  <div class="ambient ambient--noise" aria-hidden="true"></div>
+  <div class="ambient ambient--glow ambient--glow-left" aria-hidden="true"></div>
+  <div class="ambient ambient--glow ambient--glow-right" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="nav__brand" href="#home" aria-label="Go to top">
+        <span class="nav__brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="32" cy="38" rx="28" ry="7" fill="#D4A017" stroke="#8A5A00" stroke-width="2"/>
+            <path d="M14 38c0-12 8-22 18-22s18 10 18 22" fill="#F2C14E" stroke="#8A5A00" stroke-width="2"/>
+            <path d="M10 38h44" stroke="#8A5A00" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M22 20l-3-6M42 20l3-6M32 16v-7" stroke="#C0392B" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="nav__brand-text">LUFFY</span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#abilities">Abilities</a></li>
+          <li><a class="nav__link" href="#bounty">Bounty</a></li>
+          <li><a class="nav__link" href="#crew">Crew</a></li>
+          <li><a class="nav__link" href="#adventures">Adventures</a></li>
+          <li><a class="nav__link" href="#gallery">Gallery</a></li>
+        </ul>
+        <a class="nav__cta" href="#bounty">
+          <span class="nav__cta-dot"></span>
+          Wanted
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <img class="hero__bg-img" src="https://images.unsplash.com/photo-1505144808419-1957a94ca61e?q=80&w=1920&auto=format&fit=crop" alt="" loading="eager" fetchpriority="high">
+        <div class="hero__bg-overlay"></div>
+        <div class="hero__bg-gradient"></div>
+        <div class="hero__particles" id="hero-particles"></div>
+      </div>
+
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">Captain of the Straw Hat Pirates</span>
+          </p>
+
+          <p class="hero__pretitle">Monkey D.</p>
+          <h1 class="hero__title">
+            <span class="hero__title-line hero__title-line--main">LUFFY</span>
+          </h1>
+          <p class="hero__subtitle">
+            <span class="hero__subtitle-accent">Future</span> King of the Pirates
+          </p>
+
+          <p class="hero__description">
+            A fearless dreamer with a rubber body and an unbreakable will. 
+            He sails the Grand Line chasing freedom, protecting his crew, and 
+            reaching the legendary treasure — the One Piece.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#adventures" id="btn-journey">
+              <span class="btn__text">Explore My Journey</span>
+              <svg class="btn__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="#crew" id="btn-crew">
+              <span class="btn__text">Meet My Crew</span>
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-value">3B</span>
+              <span class="hero__stat-label">Bounty (Berries)</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <span class="hero__stat-value">10</span>
+              <span class="hero__stat-label">Straw Hat Members</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <span class="hero__stat-value">∞</span>
+              <span class="hero__stat-label">Willpower</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__visual-ring hero__visual-ring--outer" aria-hidden="true"></div>
+          <div class="hero__visual-ring hero__visual-ring--inner" aria-hidden="true"></div>
+          <div class="hero__visual-glow" aria-hidden="true"></div>
+
+          <div class="hat-emblem" aria-label="Straw Hat emblem illustration">
+            <div class="hat-emblem__rays" aria-hidden="true"></div>
+            <svg class="hat-emblem__svg" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Straw Hat">
+              <defs>
+                <radialGradient id="hatGlow" cx="50%" cy="40%" r="60%">
+                  <stop offset="0%" stop-color="#ffb347" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#ff4d2d" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="hatGold" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#F9D976"/>
+                  <stop offset="45%" stop-color="#E8B84B"/>
+                  <stop offset="100%" stop-color="#B8791A"/>
+                </linearGradient>
+                <linearGradient id="hatGoldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#D9A93A"/>
+                  <stop offset="100%" stop-color="#8A5A00"/>
+                </linearGradient>
+                <filter id="softShadow" x="-10%" y="-10%" width="130%" height="140%">
+                  <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000" flood-opacity="0.45"/>
+                </filter>
+              </defs>
+              <circle cx="210" cy="210" r="170" fill="url(#hatGlow)"/>
+              <g class="hat-emblem__sparks">
+                <circle cx="70" cy="140" r="3" fill="#F9D976"/>
+                <circle cx="350" cy="160" r="2.5" fill="#F9D976"/>
+                <circle cx="320" cy="320" r="2" fill="#ff8a65"/>
+                <circle cx="90" cy="310" r="2.5" fill="#ff8a65"/>
+                <circle cx="210" cy="60" r="2" fill="#F9D976"/>
+              </g>
+              <g filter="url(#softShadow)">
+                <ellipse cx="210" cy="265" rx="155" ry="42" fill="url(#hatGoldDark)"/>
+                <ellipse cx="210" cy="258" rx="152" ry="40" fill="url(#hatGold)"/>
+                <ellipse cx="210" cy="252" rx="132" ry="30" fill="none" stroke="#B8791A" stroke-width="1.5" opacity="0.7"/>
+                <g stroke="#B8791A" stroke-width="1" opacity="0.35" fill="none">
+                  <path d="M75 255 Q210 285 345 255"/>
+                  <path d="M85 268 Q210 295 335 268"/>
+                  <path d="M105 242 Q210 270 315 242"/>
+                </g>
+              </g>
+              <g filter="url(#softShadow)">
+                <path d="M120 255 C120 165 150 120 210 120 C270 120 300 165 300 255" fill="url(#hatGold)"/>
+                <path d="M135 250 C135 175 160 135 210 135 C260 135 285 175 285 250" fill="none" stroke="#FBE38A" stroke-width="1.5" opacity="0.6"/>
+                <g stroke="#C48A22" stroke-width="1" opacity="0.3" fill="none">
+                  <path d="M150 240 C150 180 170 150 210 150 C250 150 270 180 270 240"/>
+                  <path d="M170 245 C170 195 185 168 210 168 C235 168 250 195 250 245"/>
+                  <line x1="210" y1="122" x2="210" y2="252"/>
+                  <line x1="175" y1="132" x2="165" y2="250"/>
+                  <line x1="245" y1="132" x2="255" y2="250"/>
+                </g>
+              </g>
+              <g filter="url(#softShadow)">
+                <path d="M108 238 C145 258 175 262 210 262 C245 262 275 258 312 238 L318 268 C278 292 245 298 210 298 C175 298 142 292 102 268 Z" fill="#C62828"/>
+                <path d="M112 244 C148 262 178 266 210 266 C242 266 272 262 308 244 L312 262 C276 282 244 288 210 288 C176 288 144 282 108 262 Z" fill="#E53935"/>
+                <path d="M140 252 C170 266 190 270 210 270 C230 270 250 266 280 252" fill="none" stroke="#FF8A80" stroke-width="1.5" opacity="0.7"/>
+              </g>
+              <g class="hat-emblem__tails">
+                <path d="M300 250 L345 235 L338 258 L360 278 L330 278 L315 300 L305 270 Z" fill="#D32F2F"/>
+                <path d="M306 254 L340 244 L336 260 L350 274 L328 274 L318 290 L310 268 Z" fill="#EF5350"/>
+              </g>
+              <g transform="translate(210 196)" opacity="0.22">
+                <circle cx="0" cy="0" r="18" fill="#5D3A00"/>
+                <circle cx="-6" cy="-2" r="3.5" fill="#F9D976"/>
+                <circle cx="6" cy="-2" r="3.5" fill="#F9D976"/>
+                <path d="M-5 8 Q0 12 5 8" stroke="#F9D976" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                <rect x="-16" y="12" width="6" height="10" rx="2" fill="#5D3A00"/>
+                <rect x="10" y="12" width="6" height="10" rx="2" fill="#5D3A00"/>
+              </g>
+              <path id="hatCirclePath" d="M 210, 210 m -140, 0 a 140,140 0 1,1 280,0 a 140,140 0 1,1 -280,0" fill="none"/>
+              <text class="hat-emblem__circle-text">
+                <textPath href="#hatCirclePath" startOffset="25%">THE STRAW HAT CAPTAIN  •  THE STRAW HAT CAPTAIN  •  </textPath>
+              </text>
+            </svg>
+            <div class="hat-emblem__caption">
+              <span class="hat-emblem__caption-top">The Man Who Will Become</span>
+              <span class="hat-emblem__caption-main">King of the Pirates</span>
+            </div>
+          </div>
+
+          <div class="hero__floating-card hero__floating-card--bounty">
+            <span class="hero__floating-label">Current Bounty</span>
+            <span class="hero__floating-value">฿3,000,000,000</span>
+          </div>
+          <div class="hero__floating-card hero__floating-card--quote">
+            <span class="hero__floating-quote">"I'm gonna be King of the Pirates!"</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#about" aria-label="Scroll to About section">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </a>
+
+      <div class="hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,64 C120,120 240,120 360,96 C480,72 600,16 720,32 C840,48 960,120 1080,120 C1200,120 1320,72 1440,64 L1440,120 L0,120 Z" fill="#0a0a0a"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section section--about" id="about">
+      <div class="container">
+        <div class="section-heading section-heading--center">
+          <p class="eyebrow eyebrow--center">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">The Captain's Story</span>
+            <span class="eyebrow__line"></span>
+          </p>
+          <h2 class="section-heading__title">Born to Be <span class="text-accent">Free</span></h2>
+          <p class="section-heading__lead">
+            Monkey D. Luffy isn't just a pirate — he's a force of nature driven by an unshakable dream, boundless loyalty, and a smile that refuses to quit.
+          </p>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-visual reveal">
+            <div class="about-visual__frame">
+              <div class="about-visual__image-wrap">
+                <img 
+                  src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=900&auto=format&fit=crop" 
+                  alt="Dramatic sky and sea evoking the spirit of adventure" 
+                  class="about-visual__image"
+                  loading="lazy">
+                <div class="about-visual__image-overlay"></div>
+                <div class="about-visual__stamp">
+                  <span class="about-visual__stamp-top">Straw Hat</span>
+                  <span class="about-visual__stamp-main">Luffy</span>
+                </div>
+              </div>
+              <div class="about-visual__corner about-visual__corner--tl" aria-hidden="true"></div>
+              <div class="about-visual__corner about-visual__corner--br" aria-hidden="true"></div>
+              <div class="about-visual__badge">
+                <span class="about-visual__badge-label">Origin</span>
+                <span class="about-visual__badge-value">East Blue</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <p class="about-content__kicker">Who is Monkey D. Luffy?</p>
+            <h3 class="about-content__title">A dreamer with a straw hat, <span class="text-gold">a rubber heart,</span> and the will to change the world.</h3>
+            <p class="about-content__text">
+              Raised in Foosha Village, Luffy was inspired by the legendary pirate Red-Haired Shanks, who entrusted him with his treasured straw hat. That single promise shaped his destiny: to sail the seas, gather a crew he can trust with his life, and find the One Piece.
+            </p>
+            <p class="about-content__text">
+              After eating the Gum-Gum Devil Fruit, Luffy's body gained rubber-like powers — but his greatest strength has always been his spirit. He laughs in the face of danger, stands up for the oppressed, and never backs down when his friends are on the line.
+            </p>
+
+            <div class="about-quote">
+              <div class="about-quote__mark" aria-hidden="true">“</div>
+              <p class="about-quote__text">If you don't take risks, you can't create a future.</p>
+              <p class="about-quote__author">— Monkey D. Luffy</p>
+            </div>
+
+            <div class="about-traits">
+              <div class="trait">
+                <div class="trait__icon">
+                  <svg viewBox="0 0 24 24" fill="none" width="22" height="22" aria-hidden="true"><path d="M12 2l2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 16.9 6.2 19.87l1.1-6.47L2.6 8.82l6.5-.94L12 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <h4 class="trait__title">Fearless Dreamer</h4>
+                  <p class="trait__text">His dream is absolute — to become the King of the Pirates.</p>
+                </div>
+              </div>
+              <div class="trait">
+                <div class="trait__icon">
+                  <svg viewBox="0 0 24 24" fill="none" width="22" height="22" aria-hidden="true"><path d="M12 21s-7.5-4.35-7.5-10.2a4.5 4.5 0 0 1 7.5-3.36A4.5 4.5 0 0 1 19.5 10.8C19.5 16.65 12 21 12 21z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <h4 class="trait__title">Unbreakable Loyalty</h4>
+                  <p class="trait__text">He would go to war with the world to protect his crew.</p>
+                </div>
+              </div>
+              <div class="trait">
+                <div class="trait__icon">
+                  <svg viewBox="0 0 24 24" fill="none" width="22" height="22" aria-hidden="true"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <h4 class="trait__title">Limitless Spirit</h4>
+                  <p class="trait__text">Every defeat becomes fuel to rise stronger than before.</p>
+                </div>
+              </div>
+              <div class="trait">
+                <div class="trait__icon">
+                  <svg viewBox="0 0 24 24" fill="none" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M2 12h20M12 2c2.5 2.5 4 6 4 10s-1.5 7.5-4 10c-2.5-2.5-4-6-4-10s1.5-7.5 4-10z" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <div>
+                  <h4 class="trait__title">Bringer of Freedom</h4>
+                  <p class="trait__text">Wherever he goes, he breaks chains and inspires hope.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABILITIES ==================== -->
+    <section class="section section--abilities" id="abilities">
+      <div class="container">
+        <div class="section-heading section-heading--row">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow__line"></span>
+              <span class="eyebrow__text">Powers &amp; Growth</span>
+            </p>
+            <h2 class="section-heading__title">Abilities That <span class="text-accent">Defy Limits</span></h2>
+          </div>
+          <p class="section-heading__lead section-heading__lead--side">
+            From a rubber body to god-like freedom, Luffy's power evolves with every battle — fueled by imagination, grit, and heart.
+          </p>
+        </div>
+
+        <div class="abilities-grid">
+          <article class="ability-card reveal">
+            <div class="ability-card__top">
+              <div class="ability-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" width="28" height="28" aria-hidden="true"><path d="M12 3a7 7 0 0 0-4 12.74V18a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2.26A7 7 0 0 0 12 3z" stroke="currentColor" stroke-width="1.5"/><path d="M9 21h6M10 17v-2m4 2v-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <span class="ability-card__tag">Devil Fruit</span>
+            </div>
+            <h3 class="ability-card__title">Gomu Gomu no Mi</h3>
+            <p class="ability-card__text">The fruit that turned Luffy's body into rubber, granting him incredible elasticity, immunity to blunt attacks, and a wildly creative fighting style.</p>
+            <div class="ability-card__meter">
+              <span class="ability-card__meter-label">Mastery</span>
+              <div class="ability-card__meter-bar"><span class="ability-card__meter-fill" style="--fill: 95%"></span></div>
+            </div>
+          </article>
+
+          <article class="ability-card reveal">
+            <div class="ability-card__top">
+              <div class="ability-card__icon ability-card__icon--red">
+                <svg viewBox="0 0 24 24" fill="none" width="28" height="28" aria-hidden="true"><path d="M7 7l10 10M7 17 17 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="7" cy="7" r="2.5" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="17" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <span class="ability-card__tag">Gear Second</span>
+            </div>
+            <h3 class="ability-card__title">Speed &amp; Pressure</h3>
+            <p class="ability-card__text">By accelerating his blood flow, Luffy boosts his speed and power to overwhelming levels, striking faster than the eye can follow.</p>
+            <div class="ability-card__meter">
+              <span class="ability-card__meter-label">Impact</span>
+              <div class="ability-card__meter-bar"><span class="ability-card__meter-fill" style="--fill: 88%"></span></div>
+            </div>
+          </article>
+
+          <article class="ability-card reveal">
+            <div class="ability-card__top">
+              <div class="ability-card__icon ability-card__icon--gold">
+                <svg viewBox="0 0 24 24" fill="none" width="28" height="28" aria-hidden="true"><path d="M12 3v18M5 8c2-2 4-3 7-3s5 1 7 3c-2 2-4 3-7 3s-5-1-7-3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <span class="ability-card__tag">Gear Third</span>
+            </div>
+            <h3 class="ability-card__title">Bone Balloon</h3>
+            <p class="ability-card__text">Luffy inflates his bones to gigantic proportions, delivering devastating, island-shaking blows with massive limbs.</p>
+            <div class="ability-card__meter">
+              <span class="ability-card__meter-label">Power</span>
+              <div class="ability-card__meter-bar"><span class="ability-card__meter-fill" style="--fill: 90%"></span></div>
+            </div>
+          </article>
+
+          <article class="ability-card reveal">
+            <div class="ability-card__top">
+              <div class="ability-card__icon ability-card__icon--orange">
+                <svg viewBox="0 0 24 24" fill="none" width="28" height="28" aria-hidden="true"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0z" stroke="currentColor" stroke-width="1.5"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <span class="ability-card__tag">Gear Fourth</span>
+            </div>
+            <h3 class="ability-card__title">Boundman &amp; Beyond</h3>
+            <p class="ability-card__text">Combining Haki with his rubber body, Luffy unlocks explosive forms like Boundman and Snakeman — raw power meets unpredictable speed.</p>
+            <div class="ability-card__meter">
+              <span class="ability-card__meter-label">Ferocity</span>
+              <div class="ability-card__meter-bar"><span class="ability-card__meter-fill" style="--fill: 93%"></span></div>
+            </div>
+          </article>
+
+          <article class="ability-card ability-card--featured reveal">
+            <div class="ability-card__top">
+              <div class="ability-card__icon ability-card__icon--white">
+                <svg viewBox="0 0 24 24" fill="none" width="28" height="28" aria-hidden="true"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <span class="ability-card__tag ability-card__tag--hot">Gear Fifth</span>
+            </div>
+            <h3 class="ability-card__title">Sun God Nika</h3>
+            <p class="ability-card__text">The awakening of his true power. Luffy fights with absolute freedom, turning imagination into reality with a cartoonish, god-like joy that shakes the world.</p>
+            <div class="ability-card__meter">
+              <span class="ability-card__meter-label">Freedom</span>
+              <div class="ability-card__meter-bar"><span class="ability-card__meter-fill" style="--fill: 100%"></span></div>
+            </div>
+          </article>
+
+          <article class="ability-card reveal">
+            <div class="ability-card__top">
+              <div class="ability-card__icon ability-card__icon--crimson">
+                <svg viewBox="0 0 24 24" fill="none" width="28" height="28" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <span class="ability-card__tag">Haki</span>
+            </div>
+            <h3 class="ability-card__title">The Will Made Manifest</h3>
+            <p class="ability-card__text">Luffy commands all three forms of Haki — Observation, Armament, and the rare Conqueror's Haki — overwhelming enemies with pure willpower.</p>
+            <div class="ability-card__meter">
+              <span class="ability-card__meter-label">Willpower</span>
+              <div class="ability-card__meter-bar"><span class="ability-card__meter-fill" style="--fill: 100%"></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BOUNTY ==================== -->
+    <section class="section section--bounty" id="bounty">
+      <div class="bounty__bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?q=80&w=1920&auto=format&fit=crop" alt="" loading="lazy">
+        <div class="bounty__bg-overlay"></div>
+      </div>
+      <div class="container bounty__inner">
+        <div class="bounty__content reveal">
+          <p class="eyebrow">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">Dead or Alive</span>
+          </p>
+          <h2 class="section-heading__title">The Name That <span class="text-accent">Shakes the Seas</span></h2>
+          <p class="section-heading__lead">
+            From a nobody in the East Blue to one of the Four Emperors of the Sea — Luffy's bounty tells the story of a pirate who refused to be ignored.
+          </p>
+
+          <div class="bounty__progression">
+            <div class="bounty-step">
+              <span class="bounty-step__value">30M</span>
+              <span class="bounty-step__label">East Blue</span>
+            </div>
+            <div class="bounty-step__line" aria-hidden="true"></div>
+            <div class="bounty-step">
+              <span class="bounty-step__value">400M</span>
+              <span class="bounty-step__label">Dressrosa</span>
+            </div>
+            <div class="bounty-step__line" aria-hidden="true"></div>
+            <div class="bounty-step">
+              <span class="bounty-step__value">1.5B</span>
+              <span class="bounty-step__label">Whole Cake</span>
+            </div>
+            <div class="bounty-step__line" aria-hidden="true"></div>
+            <div class="bounty-step bounty-step--active">
+              <span class="bounty-step__value">3B</span>
+              <span class="bounty-step__label">Emperor</span>
+            </div>
+          </div>
+
+          <p class="bounty__note">
+            <span class="bounty__note-icon" aria-hidden="true">☠</span>
+            Recognized by the World Government as one of the most dangerous pirates alive.
+          </p>
+        </div>
+
+        <div class="bounty__poster-wrap reveal">
+          <div class="wanted-poster" id="wanted-poster">
+            <div class="wanted-poster__pin wanted-poster__pin--tl" aria-hidden="true"></div>
+            <div class="wanted-poster__pin wanted-poster__pin--tr" aria-hidden="true"></div>
+            <div class="wanted-poster__pin wanted-poster__pin--bl" aria-hidden="true"></div>
+            <div class="wanted-poster__pin wanted-poster__pin--br" aria-hidden="true"></div>
+            <div class="wanted-poster__inner">
+              <p class="wanted-poster__top">WANTED</p>
+              <p class="wanted-poster__sub">DEAD OR ALIVE</p>
+              <div class="wanted-poster__photo">
+                <div class="wanted-poster__photo-inner">
+                  <img src="https://images.unsplash.com/photo-1526318472351-c75fcf070305?q=80&w=800&auto=format&fit=crop" alt="Dramatic portrait-style image representing Luffy's wanted poster" loading="lazy">
+                  <div class="wanted-poster__photo-grain" aria-hidden="true"></div>
+                  <div class="wanted-poster__photo-vignette" aria-hidden="true"></div>
+                  <div class="wanted-poster__photo-caption">"STRAW HAT" LUFFY</div>
+                </div>
+              </div>
+              <p class="wanted-poster__name">MONKEY D. LUFFY</p>
+              <div class="wanted-poster__bounty">
+                <span class="wanted-poster__bounty-symbol">฿</span>
+                <span class="wanted-poster__bounty-amount" id="bounty-amount">3,000,000,000</span>
+                <span class="wanted-poster__bounty-dash">-</span>
+              </div>
+              <div class="wanted-poster__footer">
+                <span class="wanted-poster__footer-left">MARINE</span>
+                <span class="wanted-poster__footer-center">KAI</span>
+                <span class="wanted-poster__footer-right">ISSUED</span>
+              </div>
+            </div>
+          </div>
+          <p class="wanted-poster__hint">A tribute bounty poster &bull; Fan-made design</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CREW ==================== -->
+    <section class="section section--crew" id="crew">
+      <div class="container">
+        <div class="section-heading section-heading--center">
+          <p class="eyebrow eyebrow--center">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">The Straw Hat Pirates</span>
+            <span class="eyebrow__line"></span>
+          </p>
+          <h2 class="section-heading__title">Meet the <span class="text-accent">Crew</span></h2>
+          <p class="section-heading__lead">
+            A family of dreamers gathered by fate. Each member carries their own ambition — and together, they sail toward the impossible.
+          </p>
+        </div>
+
+        <div class="crew-grid">
+          <article class="crew-card reveal">
+            <div class="crew-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop" alt="Moody sky representing Roronoa Zoro" class="crew-card__image" loading="lazy">
+              <div class="crew-card__overlay"></div>
+              <span class="crew-card__role">Combatant</span>
+            </div>
+            <div class="crew-card__body">
+              <p class="crew-card__epithet">Pirate Hunter</p>
+              <h3 class="crew-card__name">Roronoa Zoro</h3>
+              <p class="crew-card__desc">The master of Three-Sword Style who dreams of becoming the world's greatest swordsman.</p>
+            </div>
+          </article>
+
+          <article class="crew-card reveal">
+            <div class="crew-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop" alt="Tropical sea representing Nami" class="crew-card__image" loading="lazy">
+              <div class="crew-card__overlay"></div>
+              <span class="crew-card__role crew-card__role--orange">Navigator</span>
+            </div>
+            <div class="crew-card__body">
+              <p class="crew-card__epithet">Cat Burglar</p>
+              <h3 class="crew-card__name">Nami</h3>
+              <p class="crew-card__desc">A brilliant navigator who charts the world's seas and dreams of drawing a map of the entire world.</p>
+            </div>
+          </article>
+
+          <article class="crew-card reveal">
+            <div class="crew-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?q=80&w=800&auto=format&fit=crop" alt="Golden horizon representing Usopp" class="crew-card__image" loading="lazy">
+              <div class="crew-card__overlay"></div>
+              <span class="crew-card__role crew-card__role--gold">Sniper</span>
+            </div>
+            <div class="crew-card__body">
+              <p class="crew-card__epithet">God Usopp</p>
+              <h3 class="crew-card__name">Usopp</h3>
+              <p class="crew-card__desc">A sharpshooter and brave warrior of the sea who dreams of becoming a legendary hero.</p>
+            </div>
+          </article>
+
+          <article class="crew-card reveal">
+            <div class="crew-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=800&auto=format&fit=crop" alt="Dramatic landscape representing Sanji" class="crew-card__image" loading="lazy">
+              <div class="crew-card__overlay"></div>
+              <span class="crew-card__role crew-card__role--blue">Cook</span>
+            </div>
+            <div class="crew-card__body">
+              <p class="crew-card__epithet">Black Leg</p>
+              <h3 class="crew-card__name">Sanji</h3>
+              <p class="crew-card__desc">The crew's fiery chef and chivalrous fighter, chasing the legendary All Blue.</p>
+            </div>
+          </article>
+
+          <article class="crew-card reveal">
+            <div class="crew-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=800&auto=format&fit=crop" alt="Soft blossoms representing Tony Tony Chopper" class="crew-card__image" loading="lazy">
+              <div class="crew-card__overlay"></div>
+              <span class="crew-card__role crew-card__role--pink">Doctor</span>
+            </div>
+            <div class="crew-card__body">
+              <p class="crew-card__epithet">Cotton Candy Lover</p>
+              <h3 class="crew-card__name">Tony Tony Chopper</h3>
+              <p class="crew-card__desc">A reindeer doctor with a big heart, determined to cure any disease in the world.</p>
+            </div>
+          </article>
+
+          <article class="crew-card reveal">
+            <div class="crew-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?q=80&w=800&auto=format&fit=crop" alt="Misty night representing Nico Robin" class="crew-card__image" loading="lazy">
+              <div class="crew-card__overlay"></div>
+              <span class="crew-card__role crew-card__role--violet">Archaeologist</span>
+            </div>
+            <div class="crew-card__body">
+              <p class="crew-card__epithet">Devil Child</p>
+              <h3 class="crew-card__name">Nico Robin</h3>
+              <p class="crew-card__desc">A calm and brilliant scholar seeking the true history of the world through the Poneglyphs.</p>
+            </div>
+          </article>
+
+          <article class="crew-card reveal">
+            <div class="crew-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800&auto=format&fit=crop" alt="Industrial sparks representing Franky" class="crew-card__image" loading="lazy">
+              <div class="crew-card__overlay"></div>
+              <span class="crew-card__role crew-card__role--cyan">Shipwright</span>
+            </div>
+            <div class="crew-card__body">
+              <p class="crew-card__epithet">Cyborg</p>
+              <h3 class="crew-card__name">Franky</h3>
+              <p class="crew-card__desc">A SUPER cola-powered shipwright who built the Thousand Sunny and dreams of a ship that circles the world.</p>
+            </div>
+          </article>
+
+          <article class="crew-card reveal">
+            <div class="crew-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=800&auto=format&fit=crop" alt="Concert lights representing Brook" class="crew-card__image" loading="lazy">
+              <div class="crew-card__overlay"></div>
+              <span class="crew-card__role crew-card__role--purple">Musician</span>
+            </div>
+            <div class="crew-card__body">
+              <p class="crew-card__epithet">Soul King</p>
+              <h3 class="crew-card__name">Brook</h3>
+              <p class="crew-card__desc">A living skeleton musician whose soulful songs lift the crew and who dreams of reuniting with Laboon.</p>
+            </div>
+          </article>
+
+          <article class="crew-card reveal">
+            <div class="crew-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=800&auto=format&fit=crop" alt="Deep ocean tones representing Jinbe" class="crew-card__image" loading="lazy">
+              <div class="crew-card__overlay"></div>
+              <span class="crew-card__role crew-card__role--teal">Helmsman</span>
+            </div>
+            <div class="crew-card__body">
+              <p class="crew-card__epithet">Knight of the Sea</p>
+              <h3 class="crew-card__name">Jinbe</h3>
+              <p class="crew-card__desc">A master helmsman and former Warlord whose calm strength and honor guide the crew through the roughest seas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ADVENTURES ==================== -->
+    <section class="section section--adventures" id="adventures">
+      <div class="container">
+        <div class="section-heading section-heading--row">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow__line"></span>
+              <span class="eyebrow__text">The Grand Line</span>
+            </p>
+            <h2 class="section-heading__title">Legendary <span class="text-accent">Adventures</span></h2>
+          </div>
+          <p class="section-heading__lead section-heading__lead--side">
+            Every island is a story. Every battle is a step closer to the One Piece. Scroll through the journey that forged a legend.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-wrap">
+        <div class="timeline" id="adventure-timeline">
+          <article class="timeline-card reveal">
+            <div class="timeline-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?q=80&w=900&auto=format&fit=crop" alt="Ocean horizon representing East Blue" class="timeline-card__image" loading="lazy">
+              <div class="timeline-card__overlay"></div>
+            </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__arc">Saga 01</span>
+              <h3 class="timeline-card__title">East Blue</h3>
+              <p class="timeline-card__text">Where the dream begins. Luffy sets sail, gathers his first crewmates, and declares his ambition to the world.</p>
+            </div>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=900&auto=format&fit=crop" alt="Lush landscape representing Alabasta" class="timeline-card__image" loading="lazy">
+              <div class="timeline-card__overlay"></div>
+            </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__arc">Saga 02</span>
+              <h3 class="timeline-card__title">Alabasta</h3>
+              <p class="timeline-card__text">A kingdom on the brink. Luffy stands against Crocodile to save a nation and protect his friend Vivi.</p>
+            </div>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=900&auto=format&fit=crop" alt="Sky and clouds representing Skypiea" class="timeline-card__image" loading="lazy">
+              <div class="timeline-card__overlay"></div>
+            </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__arc">Saga 03</span>
+              <h3 class="timeline-card__title">Skypiea</h3>
+              <p class="timeline-card__text">An island in the sky. Luffy rings the golden bell and proves that no dream is too high to reach.</p>
+            </div>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=900&auto=format&fit=crop" alt="City lights representing Water 7 and Enies Lobby" class="timeline-card__image" loading="lazy">
+              <div class="timeline-card__overlay"></div>
+            </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__arc">Saga 04</span>
+              <h3 class="timeline-card__title">Enies Lobby</h3>
+              <p class="timeline-card__text">A declaration of war against the world. Luffy burns the flag to bring Robin back home.</p>
+            </div>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?q=80&w=900&auto=format&fit=crop" alt="Stormy sea representing Marineford" class="timeline-card__image" loading="lazy">
+              <div class="timeline-card__overlay"></div>
+            </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__arc">Saga 05</span>
+              <h3 class="timeline-card__title">Marineford</h3>
+              <p class="timeline-card__text">The summit war. A heartbreaking battle that reshapes Luffy's resolve and the fate of the seas.</p>
+            </div>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?q=80&w=900&auto=format&fit=crop" alt="Japanese scenery representing Wano" class="timeline-card__image" loading="lazy">
+              <div class="timeline-card__overlay"></div>
+            </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__arc">Saga 06</span>
+              <h3 class="timeline-card__title">Wano Country</h3>
+              <p class="timeline-card__text">The land of samurai. Luffy awakens a new power, defeats Kaido, and rises as an Emperor of the Sea.</p>
+            </div>
+          </article>
+        </div>
+        <div class="timeline-hint container">
+          <span class="timeline-hint__icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+          <span>Drag or scroll to explore the journey</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY ==================== -->
+    <section class="section section--gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading section-heading--center">
+          <p class="eyebrow eyebrow--center">
+            <span class="eyebrow__line"></span>
+            <span class="eyebrow__text">Moments of the Voyage</span>
+            <span class="eyebrow__line"></span>
+          </p>
+          <h2 class="section-heading__title">The Pirate's <span class="text-accent">Gallery</span></h2>
+          <p class="section-heading__lead">
+            A visual tribute to the spirit of adventure — oceans, horizons, and the freedom Luffy fights for.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--wide reveal">
+            <img src="https://images.unsplash.com/photo-1505144808419-1957a94ca61e?q=80&w=1200&auto=format&fit=crop" alt="Vast ocean waves under dramatic light" class="gallery-item__image" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span class="gallery-item__tag">The Grand Line</span>
+              <span class="gallery-item__title">Where Legends Sail</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?q=80&w=800&auto=format&fit=crop" alt="Powerful ocean wave" class="gallery-item__image" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span class="gallery-item__tag">Unbreakable</span>
+              <span class="gallery-item__title">Rise Again</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=800&auto=format&fit=crop" alt="Dramatic stormy sky" class="gallery-item__image" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span class="gallery-item__tag">The Dream</span>
+              <span class="gallery-item__title">Beyond the Horizon</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=800&auto=format&fit=crop" alt="Sunset over the ocean" class="gallery-item__image" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span class="gallery-item__tag">Nakamas</span>
+              <span class="gallery-item__title">A Crew Like No Other</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?q=80&w=800&auto=format&fit=crop" alt="Waves crashing on the shore" class="gallery-item__image" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span class="gallery-item__tag">Freedom</span>
+              <span class="gallery-item__title">The Open Sea</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--wide reveal">
+            <img src="https://images.unsplash.com/photo-1468581264429-2548ef9eb732?q=80&w=1200&auto=format&fit=crop" alt="Vast sea with dramatic clouds" class="gallery-item__image" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span class="gallery-item__tag">The Promise</span>
+              <span class="gallery-item__title">King of the Pirates</span>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="gallery__note">Gallery uses cinematic, royalty-free ocean imagery as replaceable placeholders.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer">
+    <div class="footer__top">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <div class="footer__mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="54" height="54" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="32" cy="38" rx="28" ry="7" fill="#D4A017" stroke="#8A5A00" stroke-width="2"/>
+              <path d="M14 38c0-12 8-22 18-22s18 10 18 22" fill="#F2C14E" stroke="#8A5A00" stroke-width="2"/>
+              <path d="M10 38h44" stroke="#8A5A00" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M22 20l-3-6M42 20l3-6M32 16v-7" stroke="#C0392B" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="footer__name">Monkey D. Luffy</p>
+          <p class="footer__tagline">Future King of the Pirates</p>
+        </div>
+
+        <div class="footer__nav">
+          <p class="footer__nav-title">Navigate</p>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#abilities">Abilities</a></li>
+            <li><a href="#bounty">Bounty</a></li>
+            <li><a href="#crew">Crew</a></li>
+            <li><a href="#adventures">Adventures</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__quote">
+          <p class="footer__quote-text">"As long as I'm alive, I have infinite chances!"</p>
+          <p class="footer__quote-author">— Monkey D. Luffy</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__adventure">THE ADVENTURE NEVER ENDS.</p>
+        <p class="footer__copy">&copy; 2026 Luffy Fan Portfolio. A fan-made tribute. One Piece and its characters belong to their respective owners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
